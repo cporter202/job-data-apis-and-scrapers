@@ -86,6 +86,12 @@ GitHub Actions checks the upstream Apify and CoreClaw category directories daily
 node settings/sync_catalog.js
 ```
 
+## Other job data APIs
+
+| API Name | Description |
+|----------|-------------|
+| [JobsPipe](https://jobspipe.dev) | Normalized jobs-data API & hosted OAuth MCP server covering ~50M total job postings including history (~16M active) across 57 ATS and job-board sources; free 1,000-job tier and no-key sandbox. [Docs](https://docs.jobspipe.dev) · [MCP server](https://mcp.jobspipe.dev/mcp) |
+
 ## Related directories
 
 - [API Mega List](https://github.com/cporter202/API-mega-list)
