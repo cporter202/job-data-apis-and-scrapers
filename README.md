@@ -59,6 +59,7 @@ The API lists are the main content of this repository:
 |---|---|
 | Aggregate jobs across multiple boards | [Apify catalog](catalog/README.md) |
 | Pull Glassdoor, Indeed, or LinkedIn data | [CoreClaw API list](catalog/coreclaw.md) |
+| Read employer postings as JSON | The [Jobs API](https://thejobsapi.com/docs) covers the US, Canada, UK, Australia and Germany. The [free daily feed](https://api.thejobsapi.com/v1/demo/jobs?limit=1) is limited to 500 US jobs. Full search requires an API key. |
 | Normalize jobs and deduplicate listings | [Job aggregation playbook](playbooks/job-aggregation.md) |
 | Turn hiring activity into a signal | [Hiring signals playbook](playbooks/hiring-signals.md) |
 | Compare providers before building | [Provider selection checklist](playbooks/provider-selection.md) |
